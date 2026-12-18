@@ -1,0 +1,17 @@
+name: Özellik Önerisi (Feature Request)
+description: Yeni bir kodlama, şifre veya steganografi modülü öner
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Öneri nedir?
+      description: Eklenmesini istediğiniz çözücü veya özelliği kısaca açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Örnek girdi / çıktı
+      description: Varsa örnek şifreli metin veya dosya senaryosu paylaşın.

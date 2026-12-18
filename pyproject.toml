@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peel"
+version = "1.5.4"
+description = "Automatic multi-layer encoding, cipher, archive, binary & image steganography decoder"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Egenes1978"}]
+keywords = ["ctf", "decoder", "cipher", "steganography", "forensics", "security", "cli"]
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow"]
+
+[project.scripts]
+peel = "peel:main"
+
+[project.urls]
+Homepage = "https://github.com/Egenes1978/peel"
+Repository = "https://github.com/Egenes1978/peel"
+Issues = "https://github.com/Egenes1978/peel/issues"
+
+[tool.setuptools]
+py-modules = ["peel"]

@@ -1,0 +1,37 @@
+name: Hata Bildirimi (Bug Report)
+description: Beklenmeyen bir davranış veya yanlış çözümleme bildir
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Sorunun açıklaması
+      description: Ne oldu ve ne olmasını bekliyordunuz?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Tekrarlama adımları
+      placeholder: |
+        1. Şu komutu çalıştırdım: peel ...
+        2. Şu çıktı veya hata alındı: ...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: peel sürümü (peel -V)
+      placeholder: "peel 1.5.4"
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: İşletim sistemi ve Python sürümü
+      placeholder: "Bazzite / Ubuntu 24.04 - Python 3.12"
+    validations:
+      required: true
